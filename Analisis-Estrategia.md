@@ -6,11 +6,11 @@ Los límites establecidos para la estrategia de pruebas se centraron en su presu
 
 * El talento humano dispuesto. En este caso, 4 Ingenieros Automatizadores Senior, no se piensa ni se desea contratar más personal, esto toma un tiempo no trivial y el cliente ya expresó que no cubriría costos adicionales por servicios externos.
 * El tiempo de ejecución. 8 semanas, donde cada Ingeniero invierte 8 horas de trabajo semanal, para un total de 64 horas/hombre, según indicación del cliente.
-* El presupuesto para alquilar una instancia de servidor remoto en AWS, para 200 horas de ejecución de código de pruebas de reconocimiento. Total: $60 USD. Si el cliente siente satisfacción con pruebas de reconocimiento al final del proceso, se podría sugerir que comienze a invertir en esta opción.
+* El presupuesto para alquilar una instancia de servidor remoto en AWS, para 720 horas de ejecución de código de pruebas de reconocimiento. Total: $218 USD. Si el cliente siente satisfacción con pruebas de reconocimiento al final del proceso, se podría sugerir que comienze a invertir en esta opción.
 
 ## Costos adicionales al proyecto
 
-* Nuestra organización cubrirá los 60 USD necesarios para correr la instancia AWS.
+* Nuestra organización cubrirá los 218 USD necesarios para correr la instancia AWS.
 
 ## Ventajas y desventajas del proceso de pruebas propuesto
 
